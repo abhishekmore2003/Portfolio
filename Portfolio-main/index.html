@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhishek More | Software Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>ABHISHEKMORE<span class="logo-bracket"> /&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" data-text="About">About</a></li>
+                <li><a href="#skills" data-text="Skills">Skills</a></li>
+                <li><a href="#projects" data-text="Projects">Projects</a></li>
+                <li><a href="#certifications" data-text="Certs">Achievements</a></li>
+                <li><a href="#experience" data-text="Experience">Experience</a></li>
+                <li><a href="#contact" data-text="Contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Available for opportunities
+            </div>
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-name">
+                <span class="name-line">ABHISHEK</span>
+                <span class="name-line name-highlight">MORE</span>
+            </h1>
+            <div class="hero-title-wrapper">
+                <span class="hero-title-prefix">I'm a</span>
+                <h2 class="hero-title" id="typingText">Software Engineer</h2>
+                <span class="typing-cursor">|</span>
+            </div>
+            <p class="hero-tagline">Building Python backend and AI based services and AWS serverless automation for wealth-management platforms at scale.</p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">
+                    <span>View Projects</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-glass">
+                    <span>Let's Talk</span>
+                    <i class="fas fa-comments"></i>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat" data-count="1" data-start-date="2025-05-01">
+                    <span class="stat-number">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat" data-count="20">
+                    <span class="stat-number">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Features Delivered</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat" data-count="50">
+                    <span class="stat-number">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Production Issues Resolved</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// who am i</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-image-wrapper">
+                    <div class="about-image">
+                        <img src="profile.jpg" alt="Abhishek More" class="profile-photo" onerror="this.onerror=null;this.src='profile.svg'">
+                        <div class="image-border"></div>
+                    </div>
+                    <div class="about-float-card float-card-1">
+                        <i class="fas fa-code"></i>
+                        <span>Python Backend</span>
+                    </div>
+                    <div class="about-float-card float-card-2">
+                        <i class="fab fa-aws"></i>
+                        <span>AWS Serverless</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <p class="about-text">
+                        I'm a <span class="text-highlight">Software Engineer</span> with 1+ year building Python backend and AI Based services and AWS serverless automation for a wealth-management platform supporting approximately <span class="text-highlight">500,000 financial transactions</span>.
+                    </p>
+                    <p class="about-text">
+                        I delivered 20+ backend and product features and 10 automation workflows on AWS Lambda and Step Functions, cutting manual data intervention by 30%. I resolved 50+ production issues through root cause analysis, MySQL optimization and CloudWatch-driven debugging, and independently built an Amazon Bedrock financial summary dashboard that won <span class="text-highlight">1st place in an AI Hackathon</span>.
+                    </p>
+                    <div class="about-details">
+                        <div class="detail">
+                            <div class="detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <span>Pune, MH 411041</span>
+                        </div>
+                        <div class="detail">
+                            <div class="detail-icon"><i class="fas fa-envelope"></i></div>
+                            <a href="mailto:moreabhi6710@gmail.com">moreabhi6710@gmail.com</a>
+                        </div>
+                        <div class="detail">
+                            <div class="detail-icon"><i class="fas fa-phone"></i></div>
+                            <a href="tel:+919158476710">+91 91584 76710</a>
+                        </div>
+                        <div class="detail">
+                            <div class="detail-icon"><i class="fas fa-briefcase"></i></div>
+                            <span>Software Engineer, Asset Vantage</span>
+                        </div>
+                    </div>
+                    <a href="Abhishek_More_Software_Engineer.pdf" class="btn btn-primary" download>
+                        <span>Download Resume</span>
+                        <i class="fas fa-download"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// what i do</span>
+                <h2 class="section-title">Skills & Expertise</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h3>Backend & APIs</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">FastAPI</span>
+                        <span class="skill-tag">Flask</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">JWT</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="92"></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrapper">
+                            <i class="fab fa-aws"></i>
+                        </div>
+                        <h3>AWS Cloud</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Lambda</span>
+                        <span class="skill-tag">Step Functions</span>
+                        <span class="skill-tag">S3</span>
+                        <span class="skill-tag">EC2</span>
+                        <span class="skill-tag">IAM</span>
+                        <span class="skill-tag">SNS</span>
+                        <span class="skill-tag">CloudWatch</span>
+                        <span class="skill-tag">Glue</span>
+                        <span class="skill-tag">Amazon Bedrock</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="88"></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Data, Testing & Ops</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Query Optimization</span>
+                        <span class="skill-tag">pytest</span>
+                        <span class="skill-tag">unittest</span>
+                        <span class="skill-tag">Postman</span>
+                        <span class="skill-tag">GitHub Actions</span>
+                        <span class="skill-tag">Jenkins</span>
+                        <span class="skill-tag">GitLab CI</span>
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">RCA</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="86"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// my work</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-th"></i> All
+                </button>
+                <button class="filter-btn" data-filter="ai">
+                    <i class="fas fa-brain"></i> AI
+                </button>
+                <button class="filter-btn" data-filter="backend">
+                    <i class="fas fa-code"></i> Backend
+                </button>
+                <button class="filter-btn" data-filter="hybrid">
+                    <i class="fas fa-chart-line"></i> Analytics
+                </button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="ai">
+                    <div class="project-card-inner">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <a href="https://github.com/abhishekmore2003" class="project-overlay-btn" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                            </div>
+                            <i class="fas fa-robot project-icon"></i>
+                            <div class="project-number">01</div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-category-tag">AI</div>
+                            <h3>AI-Powered Financial Summary Dashboard</h3>
+                            <p>Built independently end-to-end — design, development, integration, testing and demo. Integrated Amazon Bedrock to generate summaries from platform financial data and won 1st place in an AI Hackathon.</p>
+                            <div class="project-tech">
+                                <span>Amazon Bedrock</span>
+                                <span>Python</span>
+                                <span>AWS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="backend">
+                    <div class="project-card-inner">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <a href="https://github.com/abhishekmore2003" class="project-overlay-btn" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                            </div>
+                            <i class="fas fa-exchange-alt project-icon"></i>
+                            <div class="project-number">02</div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-category-tag">Backend</div>
+                            <h3>Custom Transaction FX Rate Module</h3>
+                            <p>Engineered a transaction-level FX rate module that applied Refinitiv FX rates during custodian statement processing, with backend validation and MySQL persistence of converted values.</p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>PHP</span>
+                                <span>JavaScript</span>
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="hybrid">
+                    <div class="project-card-inner">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <a href="https://github.com/abhishekmore2003" class="project-overlay-btn" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                            </div>
+                            <i class="fas fa-chart-line project-icon"></i>
+                            <div class="project-number">03</div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-category-tag">Analytics</div>
+                            <h3>Financial Analytics Dashboard</h3>
+                            <p>Delivered a reporting dashboard covering portfolio performance, general ledger and balance sheet analysis, with a React.js front end served by Python back-end logic, MySQL and AWS Lambda.</p>
+                            <div class="project-tech">
+                                <span>React.js</span>
+                                <span>Python</span>
+                                <span>MySQL</span>
+                                <span>AWS Lambda</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section section-alt" id="certifications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// credentials</span>
+                <h2 class="section-title">Achievements & Certifications</h2>
+            </div>
+            <div class="certs-grid">
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-trophy"></i></div>
+                    <h4>1st Place — AI Hackathon</h4>
+                    <p>Amazon Bedrock financial summary dashboard</p>
+                    <div class="cert-badge">Winner</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-award"></i></div>
+                    <h4>Bright Beginner Award</h4>
+                    <p>Asset Vantage (UNIDEL)</p>
+                    <div class="cert-badge">Award</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-star"></i></div>
+                    <h4>HackerRank 4-Star Problem Solving</h4>
+                    <p>Software Engineer Certificate</p>
+                    <div class="cert-badge">Verified</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-brain"></i></div>
+                    <h4>Generative AI for Software Development</h4>
+                    <p>DeepLearning.AI</p>
+                    <div class="cert-badge">Certified</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// my journey</span>
+                <h2 class="section-title">Experience</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot">
+                        <div class="timeline-dot-ring"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">May 2025 – Present</div>
+                        <h3>Software Engineer</h3>
+                        <h4>Asset Vantage, Pune, India</h4>
+                        <ul>
+                            <li>Developed and delivered 20+ backend and product features in Python and PHP for a wealth-management platform supporting approximately 500,000 financial transactions.</li>
+                            <li>Automated 10 data and reporting workflows using AWS Lambda and AWS Step Functions, reducing manual data intervention by 30%.</li>
+                            <li>Resolved 50+ production issues, diagnosing failures from CloudWatch logs and database queries and applying root cause analysis (RCA) to fix underlying causes rather than symptoms.</li>
+                            <li>Built and integrated REST APIs with FastAPI, implementing JWT authentication, request validation, API rate limiting and health-check endpoints.</li>
+                            <li>Optimized MySQL queries and database access paths in financial reporting workflows, improving response times on data-heavy operations.</li>
+                            <li>Configured AWS CloudWatch monitoring and SNS alerting across automated workflows, surfacing failures early and shortening time to diagnosis.</li>
+                            <li>Implemented automated tests with pytest and unittest and validated API behaviour in Postman, running them through CI/CD pipelines on GitHub Actions, Jenkins and GitLab CI.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>Python</span><span>PHP</span><span>FastAPI</span><span>AWS Lambda</span><span>Step Functions</span><span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot">
+                        <div class="timeline-dot-ring"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Dec 2021 – Jun 2025</div>
+                        <h3>Bachelor of Engineering, Computer Engineering</h3>
+                        <h4>MET's Institute of Engineering, Nashik, India</h4>
+                        <ul>
+                            <li>Completed a Bachelor of Engineering in Computer Engineering with a foundation in software development, data structures, algorithms and systems design.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>Computer Engineering</span><span>DSA</span><span>Software Development</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// let's connect</span>
+                <h2 class="section-title">Get In Touch</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p class="contact-text">
+                        I'm always open to discussing backend engineering, AWS serverless work, or product features for financial platforms. Feel free to reach out!
+                    </p>
+                    <div class="contact-cards">
+                        <a class="contact-card" href="mailto:moreabhi6710@gmail.com">
+                            <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <span class="contact-card-label">Email</span>
+                                <span class="contact-card-value">moreabhi6710@gmail.com</span>
+                            </div>
+                        </a>
+                        <a class="contact-card" href="tel:+919158476710">
+                            <div class="contact-card-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <span class="contact-card-label">Mobile</span>
+                                <span class="contact-card-value">+91 91584 76710</span>
+                            </div>
+                        </a>
+                        <div class="contact-card">
+                            <div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <span class="contact-card-label">Location</span>
+                                <span class="contact-card-value">Pune, MH 411041</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/abhishekmore2003" class="social-link" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-github"></i>
+                            <span class="social-tooltip">GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abhishek-more-a10853283/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-linkedin"></i>
+                            <span class="social-tooltip">LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="user_name" placeholder="Your Name" autocomplete="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="user_email" placeholder="youremail@example.com" autocomplete="email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Project Discussion">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Tell me about your project..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                    <div id="formStatus" class="form-status" style="display:none; margin-top: 15px; padding: 10px; border-radius: 4px;"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#hero" class="footer-logo">&lt;ABHISHEK MORE /&gt;</a>
+                <p>Designed & Built with <i class="fas fa-heart"></i> for Backend &amp; AWS</p>
+                <p class="footer-copy">&copy; 2026 Abhishek More. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
